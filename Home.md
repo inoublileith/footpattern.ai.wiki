@@ -6,6 +6,7 @@
 * Features
 * Getting Started
 
-### Overview 
+1. ### Overview 
+Provide a brief introduction to the mobile app, its purpose, and target audience.
 ### Features
 ### Getting Started
