@@ -182,29 +182,125 @@ _**_Installation_<br/>**_
 * Navigate to the directory where you want to store your project.
 * Run the following command to clone your app's repository:
 
-`git clone https://github.com/your-username/your-repository.git
-`bash
+```bash
+git clone https://github.com/your-username/your-repository.git
+```
+2. Install Dependencies:
+
+* Navigate to the project directory using the terminal:
+
+```bash
+cd your-repository
+```
+* Run the following command to fetch and install the project's dependencies using pub (Flutter's package manager):
+
+```bash
+flutter pub get
+```
+3. Configure Environment Variables:
+
+* Set up your environment variables, including your Supabase project credentials, API keys, and other configuration settings. Typically, you'd store these in a `.env` or `.env.local` file and load them using a package like `flutter_dotenv`.
+
+4. Start Development Server:
+
+* Run your Flutter app on a development server. Use the following command:
+
+```bash
+flutter run
+```
+This will start the development server and launch your app on an emulator or physical device.
+
+5. Connect to Supabase:
+
+* Implement GraphQL queries and mutations to connect to your Supabase database. Refer to the Supabase documentation for guidance on integrating Supabase with GraphQL: [Supabase GraphQL Documentation](https://supabase.io/docs/guides/using-graphql)
+
+6. Test and Debug:
+
+* Test your app's functionality and debug any issues as needed. You can use the debugging tools provided by your IDE.
+
 
 ### Contribution Guidelines
-Explain how contributors can get involved, submit bug reports, feature requests, or code contributions.
+
+We welcome contributions from the community to help improve our mobile app. Whether you want to report a bug, request a new feature, or contribute code, here's how you can get involved:
+
+1. Reporting Bugs:
+
+If you encounter a bug or issue with the app, please check if it has already been reported in our [Issue Tracker](https://chat.openai.com/c/7ec9a6ed-77d0-46fb-b532-f428e638091f#). If not, you can submit a new issue. To do so, follow these steps:
+* Click on the "Issues" tab in our GitHub repository.
+* Click the "New Issue" button.
+* Provide a descriptive title and detailed description of the bug, including steps to reproduce it.
+* Add relevant labels to categorize the issue (e.g., "bug," "high priority," etc.).
+* Include any relevant screenshots or error logs if possible.
+
+2. Requesting Features:
+
+If you have an idea for a new feature or enhancement to the app, we'd love to hear it! Please follow these steps:
+* Click on the "Issues" tab in our GitHub repository.
+* Click the "New Issue" button.
+* Select the "Feature Request" template.
+* Provide a clear and detailed description of the feature you're requesting, including the problem it solves and any potential use cases.
+
+3. Code Contributions:
+
+If you're interested in contributing code to the project, please follow these guidelines:
+* Fork the repository to your own GitHub account.
+* Create a new branch for your changes:
+
+```bash
+git checkout -b feature/your-feature-name
+```
+* Make your code changes, following our coding standards and practices.
+* Test your changes to ensure they work as expected.
+* Commit your changes with a descriptive commit message:
+
+```bash
+git commit -m "Added feature X"
+```
+* Push your changes to your fork:
+
+```bash
+git push origin feature/your-feature-name
+```
+* Create a pull request (PR) in our repository with a clear title and description of your changes.
+
+4. Code Review and Merge:
+
+The maintainers of the project will review your PR, provide feedback, and, once approved, merge your changes into the main codebase.
+
+5. Code of Conduct:
+
+We expect all contributors to adhere to our [Code of Conduct](https://chat.openai.com/c/7ec9a6ed-77d0-46fb-b532-f428e638091f#), which promotes a welcoming and inclusive community.
+By following these contribution guidelines, you can help us make our app better and more robust. We appreciate your involvement and look forward to collaborating with you to improve the app. If you have any questions or need assistance, please don't hesitate to reach out to our maintainers or community members.
+
 ## Troubleshooting
 * Common Issues
 * FAQ
 ### Common Issues
-List and explain common problems users might encounter and provide solutions or workarounds.
+
+We're continuously improving our app to provide a seamless user experience. As we gather feedback from users and identify common issues, we will list and explain them here, along with solutions or workarounds.
+
+Please stay tuned for updates in this section.
+
 ### FAQ
-Answer frequently asked questions about the app.
+
+At this early stage of our app's development, we understand that you may have questions. We will be collecting frequently asked questions from our users and providing clear and helpful answers in this section.
+
+If you have any questions or encounter issues, please feel free to [contact us](https://chat.openai.com/c/7ec9a6ed-77d0-46fb-b532-f428e638091f#contact) directly, and we'll be happy to assist you.
+
 ## Release Notes
 * Version History
 * Changelog
 ### Version History
-List previous app versions and their release dates.
+
+In this section, we will list the previous app versions and their release dates as soon as they become available.
+
 ### Changelog
-Detail the changes, improvements, and bug fixes for each app version.
+
+We will provide details on changes, improvements, and bug fixes for each app version in this section once the app evolves and new versions are released.
+
 ## License
-Specify the app's license and provide a link to the full license text.
+
+The app is released under [License Name]. For the full text of the license, please visit [Link to License Text].
 
 ## Contact
-Provide contact information for users who need to get in touch with support or the development team.
-Additional Resources
-Link to related blog posts, videos, or external resources that can help users better understand and use the app.<br/>
+Email:inoublileith6@gmail.com
