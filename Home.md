@@ -6,4 +6,6 @@
 * Features
 * Getting Started
 
-### Overview
+1. Overview
+2. Features
+3. Getting Started
