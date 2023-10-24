@@ -1,5 +1,7 @@
-# FootPattern.ai Documentation
-## Introduction
+FootPattern.ai Documentation
+Introduction
+***
+
 
 * Overview
 * Features 
