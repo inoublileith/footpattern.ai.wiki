@@ -11,7 +11,7 @@ Provide a brief introduction to the mobile app, its purpose, and target audience
 ### Features
 List the key features and functionalities of the mobile app.
 ### Getting Started
-1. User Registration
+1. User Registration__
 Explain how users can create an account in the app and what information they need to provide.
 
 2. Login
