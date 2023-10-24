@@ -26,6 +26,6 @@ Explain how to use the main features of the app, such as creating, viewing, or e
 ### Getting Started
 
 * Installation
-* User Guide
-**Installation**
-**User Guide**
+* User Guide<br/><br/>
+**Installation**<br/>
+**User Guide**<br/>
